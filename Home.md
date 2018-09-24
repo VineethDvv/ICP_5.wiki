@@ -15,6 +15,7 @@ Code Snippet 3 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20Code
 If it skips the previous block( network_provider block) then it checks for gps provider, if it is working then it enters the block otherwise skip this too.
 
 Screenshot 1 : ![](https://github.com/VineethDvv/ICP_5/blob/master/Screenshot%201.jpeg)
+The First page or activity of the application which provides the two button on which 
 
 Screenshot 2 : ![](https://github.com/VineethDvv/ICP_5/blob/master/Screenshot%202.jpeg)
 
