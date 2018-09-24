@@ -7,6 +7,7 @@ Team : 3-2
 Objective : To display the current location of the user along with the coordinates.
 
 Code Snippet 1 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet1.PNG)
+Declaring and initialising the locationManager and GoogleMap Variable whihc are further used for getting the location coordinates. 
 
 Code Snippet 2 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet2.PNG)
 Enters into the block if network provider is working, if the nwteork provider is not working then it skip it and serach for another block whihc suits it. 
