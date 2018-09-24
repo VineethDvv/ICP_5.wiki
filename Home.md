@@ -10,7 +10,7 @@ Code Snippet 1 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20Code
 
 Code Snippet 2 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet2.PNG)
 
-Code Snippet 3 : https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet3.PNG
+Code Snippet 3 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet3.PNG)
 
 
 
