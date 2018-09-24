@@ -9,8 +9,10 @@ Objective : To display the current location of the user along with the coordinat
 Code Snippet 1 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet1.PNG)
 
 Code Snippet 2 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet2.PNG)
+Enters into the block if network provider is working, if the nwteork provider is not working then it skip it and serach for another block whihc suits it. 
 
 Code Snippet 3 : ![](https://github.com/VineethDvv/ICP_5/blob/master/ICP5%20CodeSnippet3.PNG)
+If it skips the previous block( network_provider block) then it checks for gps provider, if it is working then it enters the block otherwise skip this too.
 
 
 
